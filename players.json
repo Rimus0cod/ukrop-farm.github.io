@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T06:01:44.657613+00:00",
+  "updatedAt": "2026-12-17T13:21:07.546542+00:00",
   "source": "Steam + Dotabuff (OpenDota fallback)",
   "players": [
     {
@@ -38,8 +38,14 @@
       "role": "POSITION 3",
       "roleRu": "Offlane",
       "steam": "https://steamcommunity.com/id/platinarnbklub",
-      "steamId": "",
-      "active": true
+      "steamId": "76561198846783217",
+      "active": true,
+      "avatar": "https://avatars.akamai.steamstatic.com/f1d70867b72fdd2f44192b7d96ec578eb6ea2e90_full.jpg",
+      "steamName": "Steam Community :: lllme",
+      "rank": "Crusader 5",
+      "favoriteHero": "Timbersaw",
+      "dataSource": "OpenDota fallback",
+      "dotabuff": "https://www.dotabuff.com/players/886517489"
     },
     {
       "nick": "Yarking",
