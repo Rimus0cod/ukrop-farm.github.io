@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T05:50:26.934624+00:00",
+  "updatedAt": "2026-12-21T15:40:33.708070+00:00",
   "source": "Steam + Dotabuff (OpenDota fallback)",
   "players": [
     {
@@ -72,8 +72,8 @@
       "active": true,
       "rank": "Archon 3",
       "favoriteHero": "Jakiro",
-      "avatar": "https://avatars.fastly.steamstatic.com/68253582997c56844bb77e2dc5e5362771bdc312_full.jpg",
-      "steamName": "Steam Community :: 6760 дні без сексу",
+      "avatar": "https://avatars.fastly.steamstatic.com/459a7cafcaa0dc5e67a40310f5d7529a4190ef57_full.jpg",
+      "steamName": "Steam Community :: 6832 дні без сексу",
       "dotabuff": "https://www.dotabuff.com/players/1169447594",
       "dataSource": "OpenDota fallback"
     }
