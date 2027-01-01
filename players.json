@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T07:08:06.988730+00:00",
+  "updatedAt": "2027-01-01T19:58:20.450530+00:00",
   "source": "Steam + Dotabuff (OpenDota fallback)",
   "players": [
     {
@@ -12,8 +12,8 @@
       "active": true,
       "rank": "Divine 3",
       "favoriteHero": "Invoker",
-      "avatar": "https://avatars.fastly.steamstatic.com/4a37cf9a4c40fb37a99c0919173957549847113f_full.jpg",
-      "steamName": "Steam Community :: do it all",
+      "avatar": "https://avatars.fastly.steamstatic.com/7329be886d9452be6ccababfe61eb1fdacd33766_full.jpg",
+      "steamName": "Steam Community :: Пастух",
       "dotabuff": "https://www.dotabuff.com/players/1187895410",
       "dataSource": "OpenDota fallback"
     },
